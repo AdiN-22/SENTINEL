@@ -17,7 +17,7 @@ on an OLED.
 
 | Component | Part |
 |---|---|
-| MCU | ESP32 (both nodes) |
+| MCU | ESP32 (on both base stn and soldier unit)     |
 | IMU | MPU6050 (accel + gyro) |
 | Heart-rate/SpO2 | MAX30105/MAX30102 |
 | GPS | u-blox-style module (via TinyGPSPlus) |
@@ -28,10 +28,12 @@ on an OLED.
 
 ```
 sentinel/
-├── wearable_node/     # ESP32 firmware for the body-worn telemetry node
-│   └── wearable_node.ino
-└── base_station/       # ESP32 firmware for the receiving base station
-    └── base_station.ino
+├── wearable_node.ino #ESP32 firmware for the body-worn telemetry node
+│   
+└── base_station.ino # ESP32 firmware for the receiving base station
+├── .gitignore
+└── README.md
+ 
 ```
 
 ## Wearable Node (Tx)
